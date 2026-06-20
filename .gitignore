@@ -1,0 +1,58 @@
+# OS/editor metadata
+.DS_Store
+.vscode/
+.codex/
+.agents/
+
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments
+.env
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# Raw data, downloaded datasets, and archives
+data/
+shhs.zip
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Experiment outputs and preprocessing caches
+phase1_runs/
+phase1_cache/
+runs/
+outputs/
+checkpoints/
+wandb/
+
+# Model weights, checkpoints, and binary scientific artifacts
+pretrained_model/
+*.pt
+*.pth
+*.ckpt
+*.ckpt*
+*.pkl
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.mat
+*.edf
+*.data-*
+*.index
+*.meta
